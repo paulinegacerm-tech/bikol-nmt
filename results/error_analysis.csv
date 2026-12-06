@@ -1,0 +1,10 @@
+direction,source,reference,hypothesis,chrF++,auto_category,manual_category
+"viga2eng","Sain ka mapunta nintuyan?","Where are you going now?","Where do you go today?","28.802990330495508","Lexical / Other",""
+"viga2eng","Marhay na hapon, kapitbahay.","Good afternoon, neighbor.","Good evening, neighbor.","51.36813439860028","Lexical / Other",""
+"viga2eng","Mapunta ako sa sentro ning banwa.","I am going to the town center.","I go to the town center.","68.40805210137586","Lexical / Other",""
+"viga2eng","Malipot yung inumon na tubig.","The drinking water is cold.","The drinking water is safe.","75.03895814965608","Lexical / Other",""
+"eng2viga","Where are you going now?","Sain ka mapunta nintuyan?","Saan ka palakaw ninto?","20.705040703898252","Morphological / Prefix",""
+"eng2viga","I am going to the town center.","Mapunta ako sa sentro ning banwa.","Ako gaparibod sa sentro ning banwa.","65.13931290486326","Lexical / Other",""
+"eng2viga","The drinking water is cold.","Malipot yung inumon na tubig.","Yung inumon na tubig ning malipot.","67.56270982605726","Word Order / Syntactic",""
+"eng2viga","Good afternoon, neighbor.","Marhay na hapon, kapitbahay.","Marhay na aga, kapitbahay.","68.7496018202632","Lexical / Other",""
+"eng2viga","I like sweet ripe bananas.","Gusto ko ning mahamis na hinog na batag.","Gusto ko ning mahamis na batag.","77.81039677901914","Word Order / Syntactic",""

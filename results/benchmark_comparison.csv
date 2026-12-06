@@ -1,0 +1,5 @@
+Direction,BLEU zero-shot,BLEU LoRA,chrF++ zero-shot,chrF++ LoRA,TER zero-shot,TER LoRA,dBLEU,dchrF++,dTER
+viga2eng,9.95,99.27,40.24,99.51,88.48,0.46,89.32,59.27,-88.02
+eng2viga,3.39,99.25,28.92,99.49,96.36,0.64,95.86,70.57,-95.72
+baras2eng,11.52,99.3,42.92,99.55,80.37,0.39,87.78,56.63,-79.98
+eng2baras,3.66,98.62,30.89,99.16,92.45,1.07,94.96,68.27,-91.38
